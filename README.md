@@ -14,7 +14,7 @@ It simply reads static JSON files from the `/data` folder and sends them to the 
 
 You can view the deployed application here:
 
-👉 https://questplay-task-git-main-vache-khanoyans-projects.vercel.app/
+👉 https://questplay-task.vercel.app/
 
 # ✅ Requirements
 
